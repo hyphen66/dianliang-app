@@ -1,0 +1,21 @@
+# Render 部署配置
+# 文档：https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: dianliang-app
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server/server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 8000
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: data
+      mountPath: /var/data
+      sizeGB: 1

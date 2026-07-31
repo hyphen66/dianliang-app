@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#FAF6F0" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>电量加满，快乐加倍</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Long+Cang&family=Ma+Shan+Zheng&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- 移动端抽屉遮罩 -->
+  <div id="sidebarMask" class="sidebar-mask"></div>
+
+  <!-- 侧边栏 -->
+  <aside id="sidebar" class="sidebar">
+    <div class="sidebar-inner">
+      <div class="brand">
+        <span class="brand-logo">
+          <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+            <path d="M16 2 L18 12 L28 14 L18 16 L16 26 L14 16 L4 14 L14 12 Z" fill="#FFC857" stroke="#8B5A3C" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>电量加满</strong>
+          <em>快乐加倍</em>
+        </span>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-item" data-route="home">
+          <span class="nav-icon" data-icon="home"></span>
+          <span class="nav-label">首页</span>
+        </a>
+        <a class="nav-item" data-route="plan">
+          <span class="nav-icon" data-icon="plan"></span>
+          <span class="nav-label">生活计划</span>
+        </a>
+        <a class="nav-item" data-route="english">
+          <span class="nav-icon" data-icon="english"></span>
+          <span class="nav-label">英语学习</span>
+        </a>
+        <a class="nav-item" data-route="news">
+          <span class="nav-icon" data-icon="news"></span>
+          <span class="nav-label">资讯</span>
+        </a>
+        <a class="nav-item" data-route="trending">
+          <span class="nav-icon" data-icon="trending"></span>
+          <span class="nav-label">热门推荐</span>
+        </a>
+        <a class="nav-item" data-route="exercise">
+          <span class="nav-icon" data-icon="exercise"></span>
+          <span class="nav-label">运动计划</span>
+        </a>
+        <a class="nav-item" data-route="period">
+          <span class="nav-icon" data-icon="period"></span>
+          <span class="nav-label">经期记录</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a class="nav-item footer-item" data-route="settings">
+          <span class="nav-icon" data-icon="settings"></span>
+          <span class="nav-label">设置</span>
+        </a>
+        <button id="toggleSidebar" class="toggle-btn" aria-label="收起/展开侧边栏">
+          <span class="toggle-arrow">«</span>
+          <span class="toggle-text">收起</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- 主内容 -->
+  <main id="main" class="main">
+    <!-- 移动端顶部栏 -->
+    <header class="topbar">
+      <button id="menuBtn" class="menu-btn" aria-label="打开菜单">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 7h16M4 12h16M4 17h16" stroke="#8B5A3C" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <div class="topbar-title">电量加满，快乐加倍</div>
+      <div class="topbar-avatar" id="topbarAvatar"></div>
+    </header>
+
+    <!-- 路由出口 -->
+    <section id="view" class="view"></section>
+  </main>
+
+  <!-- 脚本 -->
+  <script src="js/utils.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/assets.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/pages/home.js"></script>
+  <script src="js/pages/plan.js"></script>
+  <script src="js/pages/english.js"></script>
+  <script src="js/pages/news.js"></script>
+  <script src="js/pages/trending.js"></script>
+  <script src="js/pages/exercise.js"></script>
+  <script src="js/pages/period.js"></script>
+  <script src="js/pages/settings.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
