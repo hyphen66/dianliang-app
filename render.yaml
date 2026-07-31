@@ -1,5 +1,6 @@
-# Render 部署配置
-# 文档：https://render.com/docs/blueprint-spec
+# Render 部署配置（免费层适配版）
+# 注意：Render 免费层不支持持久磁盘，数据存容器内（重启会丢）
+# 建议后续升级 Starter 套餐（$7/月）以获得持久磁盘
 services:
   - type: web
     name: dianliang-app
@@ -8,14 +9,11 @@ services:
     buildCommand: npm install
     startCommand: node server/server.js
     healthCheckPath: /api/health
+    autoDeploy: true
     envVars:
       - key: NODE_ENV
         value: production
       - key: PORT
         value: 8000
       - key: DATA_DIR
-        value: /var/data
-    disk:
-      name: data
-      mountPath: /var/data
-      sizeGB: 1
+        value: /tmp/data
